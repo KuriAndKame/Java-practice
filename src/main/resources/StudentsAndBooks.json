@@ -1,0 +1,97 @@
+[
+  {
+    "fullName": "Иванов Иван Иванович",
+    "listOfBook": [
+      {
+        "title": "Государство — Платон",
+        "numberOfPages": 416,
+        "publishDate": "0380-01-01"
+      },
+      {
+        "title": "Никомахова этика — Аристотель",
+        "numberOfPages": 320,
+        "publishDate": "0340-01-01"
+      },
+      {
+        "title": "Критика чистого разума — Иммануил Кант",
+        "numberOfPages": 856,
+        "publishDate": "1781-01-01"
+      },
+      {
+        "title": "Генеалогия морали — Фридрих Ницше",
+        "numberOfPages": 224,
+        "publishDate": "1887-01-01"
+      },
+      {
+        "title": "Fanged Noumena — Ник Ланд",
+        "numberOfPages": 592,
+        "publishDate": "2011-01-01"
+      }
+    ]
+  },
+  {
+    "fullName": "Петров Пётр Сергеевич",
+    "listOfBook": [
+      {
+        "title": "Апология Сократа — Платон",
+        "numberOfPages": 96,
+        "publishDate": "-0399-01-01"
+      },
+      {
+        "title": "Восстание против современного мира — Юлиус Эвола",
+        "numberOfPages": 432,
+        "publishDate": "1934-01-01"
+      },
+      {
+        "title": "Оседлать тигра — Юлиус Эвола",
+        "numberOfPages": 256,
+        "publishDate": "1961-01-01"
+      },
+      {
+        "title": "Постмодернистское состояние — Жан-Франсуа Лиотар",
+        "numberOfPages": 144,
+        "publishDate": "1979-01-01"
+      },
+      {
+        "title": "Капиталистический реализм — Марк Фишер",
+        "numberOfPages": 120,
+        "publishDate": "2009-01-01"
+      },
+      {
+        "title": "Четвертая политическая теория — Александр Дугин",
+        "numberOfPages": 120,
+        "publishDate": "2009-01-01"
+      }
+    ]
+  },
+  {
+    "fullName": "Сидоров Алексей Дмитриевич",
+    "listOfBook": [
+      {
+        "title": "Человек и его символы — Карл Густав Юнг",
+        "numberOfPages": 432,
+        "publishDate": "1964-01-01"
+      },
+      {
+        "title": "Архетипы и коллективное бессознательное — Карл Густав Юнг",
+        "numberOfPages": 480,
+        "publishDate": "1959-01-01"
+      },
+      {
+        "title": "Различие и повторение — Жиль Делёз",
+        "numberOfPages": 416,
+        "publishDate": "1968-01-01"
+      },
+      {
+        "title": "Симулякры и симуляция — Жан Бодрийяр",
+        "numberOfPages": 240,
+        "publishDate": "1981-01-01"
+      },
+      {
+        "title": "Капиталистический реализм — Марк Фишер",
+        "numberOfPages": 120,
+        "publishDate": "2009-01-01"
+      }
+    ]
+  }
+]
